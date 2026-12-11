@@ -66,7 +66,8 @@ export default function AboutSection() {
     radial-gradient(ellipse 40% 40% at 80% 80%, rgba(30,80,240,0.2) 0%, transparent 40%)
   `, 
         minHeight: "100vh" }}>
-        <div style={{
+        <div style={
+          {
           maxWidth: 1200, margin: "0 auto",
           display: "grid", gridTemplateColumns: "1fr 1fr",
           gap: "clamp(40px,6vw,90px)", alignItems: "start",
